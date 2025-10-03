@@ -1,0 +1,100 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.header{
+    background-image: url(carbon-fiber-texture-background.jpg);
+    color: red;
+    padding: 20px;
+}
+.container{
+    display: inline-block;
+    margin: 10px;
+    
+}
+#add-container{
+    position: sticky;
+}
+.driver-container{
+    padding: 10px;
+    margin: 10px;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    width: 25%;
+    display: inline-block;
+    vertical-align: top;
+}
+.driver-container h2{
+    color: red;
+    margin: 10px;
+}
+h3,p{
+    margin: 10px;
+}
+.driver-container button{
+    background-color: red;
+    color: white;
+    border-radius: 5px;
+    margin: 2px;
+    padding: 2px;
+    border: none;
+    
+}
+.popup-overlay{
+    background-color: black;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    opacity: 0.8;
+    display: block;
+    top: 0;
+    z-index: 1;
+    display: none
+}
+.popup-box{
+    border: solid rgb(255, 0, 0);
+    position: absolute;
+    background-image: url(f1\ popup\ bacdground.jpg);
+    width: 20%;
+    padding: 20px;
+    top: 20%;
+    left: 35%;
+    z-index: 2;
+    display: none;
+}
+.popup-box input{
+    background-color: transparent;
+    width: 150px;
+    margin: 10px;
+    color: white;
+    border: none;
+    border: black solid;
+}
+.popup-box textarea{
+    background-color: transparent;
+     width: 150px;
+     color: white;
+    margin: 10px;
+    border: black solid;
+}
+.popup-box button{
+     border-radius: 5px;
+    margin: 2px;
+    margin-left: 10px;
+    padding: 2px;
+    border: none;
+    width: 45px;
+    background-color: black;
+    color: white;
+}
+.add-container-class{
+    margin-left: 95%;
+    margin-top: 25%;
+    position: static;
+    font-size: large;
+    color: white;
+    border-radius: 100px;
+    background-color: red;
+    padding: 10px;
+}
